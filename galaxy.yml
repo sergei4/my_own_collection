@@ -1,0 +1,8 @@
+namespace: my_own_namespace
+name: yandex_cloud_elk
+version: 1.0.0 
+readme: README.md
+authors:
+  - Mikhail Eremkin <@sergei4>
+description: "Collection with custom module my_own_module and role file_creator."
+license: MIT
